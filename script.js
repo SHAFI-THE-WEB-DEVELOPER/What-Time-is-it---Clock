@@ -1,6 +1,6 @@
 // Wrap in an event listener to ensure the DOM is ready
 document.addEventListener('DOMContentLoaded', () => {
-    let arrday = ["Sunday","Monday",'Tuesday', 'Wednesday','Friday', "Saturday"]
+    let arrday = ["Sunday","Monday",'Tuesday', 'Wednesday','Thursday', "Friday", "Saturday"]
     let arrmonth =["JANUARY","FEBUARY","MARCH", "APRIL", "MAY", "JUNE", "JULY", "AUGUST", "SEPTEMBER", "OCTOBER", "NOVEMBER", "DECEMBER"]
     let arr = [];
     for (let i = 0; i <= 11; i++) {
